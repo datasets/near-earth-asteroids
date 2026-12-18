@@ -1,0 +1,290 @@
+{
+  "name": "near-earth-asteroids",
+  "title": "Near-Earth asteroids",
+  "description": "Every known near-Earth asteroid, about 43,000, with when it was first seen, its size and whether it is potentially hazardous. Astronomers now find about 3,000 a year, up from 38 in 1990; almost all are smaller than 140 m.",
+  "keywords": [
+    "near-earth asteroids",
+    "near-earth objects",
+    "asteroid discoveries per year",
+    "potentially hazardous asteroids",
+    "nasa jpl small-body database",
+    "planetary defense"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "Public domain: US government data from NASA/JPL Solar System Dynamics, released without restriction; please credit NASA/JPL Solar System Dynamics.",
+      "path": "https://www.usa.gov/government-copyright"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NASA/JPL Solar System Dynamics, Small-Body Database (SBDB) Query API, near-Earth object group",
+      "path": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=pdes,full_name,kind,first_obs,H,diameter,pha,class,neo&sb-group=neo"
+    },
+    {
+      "title": "SBDB Query API documentation",
+      "path": "https://ssd-api.jpl.nasa.gov/doc/sbdb_query.html"
+    },
+    {
+      "title": "NASA CNEOS, Discovery Statistics (size conventions by absolute magnitude)",
+      "path": "https://cneos.jpl.nasa.gov/stats/"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "weekly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 21,
+    "gate": {
+      "resources": {
+        "neas-found-per-year": {
+          "key": "year"
+        },
+        "asteroids": {
+          "minRows": 43000,
+          "key": "designation"
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/neas-found-per-year.csv",
+      "name": "neas-found-per-year",
+      "title": "Near-Earth asteroids by year first observed, by size",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the asteroid's first recorded observation (the current year is partial)."
+          },
+          {
+            "name": "total",
+            "type": "integer",
+            "description": "Near-Earth asteroids first observed that year.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "size_1km_plus",
+            "type": "integer",
+            "description": "Of those, about 1 km across or larger (absolute magnitude H 17.75 or brighter).",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "size_140m_to_1km",
+            "type": "integer",
+            "description": "About 140 m to 1 km (H above 17.75, up to 22.0).",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "size_under_140m",
+            "type": "integer",
+            "description": "Smaller than about 140 m (H above 22.0).",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "size_unknown",
+            "type": "integer",
+            "description": "No absolute magnitude in the database.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "potentially_hazardous",
+            "type": "integer",
+            "description": "Flagged by JPL as potentially hazardous asteroids.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/near-earth-asteroids.csv",
+      "name": "asteroids",
+      "title": "Every known near-Earth asteroid",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "designation"
+        ],
+        "fields": [
+          {
+            "name": "designation",
+            "type": "string",
+            "description": "Primary designation (number for numbered asteroids, otherwise provisional designation)."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Full name as given by JPL, e.g. '433 Eros (A898 PA)'."
+          },
+          {
+            "name": "first_observed",
+            "type": "string",
+            "description": "Date of the first recorded observation (YYYY-MM-DD; YYYY or YYYY-MM where only that is known). Can be an archival image taken before the discovery."
+          },
+          {
+            "name": "absolute_magnitude",
+            "type": "number",
+            "description": "Absolute magnitude H: brightness standardised to a fixed distance; lower is bigger."
+          },
+          {
+            "name": "diameter_km",
+            "type": "number",
+            "description": "Measured diameter in kilometres, where JPL has one (a minority of objects).",
+            "unit": "km"
+          },
+          {
+            "name": "size_band",
+            "type": "string",
+            "description": "Size band from H, as NASA CNEOS uses: '1 km and larger', '140 m to 1 km' or 'smaller than 140 m'.",
+            "constraints": {
+              "enum": [
+                "1 km and larger",
+                "140 m to 1 km",
+                "smaller than 140 m",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "potentially_hazardous",
+            "type": "boolean",
+            "description": "JPL's potentially hazardous asteroid flag, based on H 22.0 or brighter and an orbit passing within 0.05 au of Earth's (a few flagged objects now have revised H slightly above 22; one missing flag is written as false)."
+          },
+          {
+            "name": "orbit_class",
+            "type": "string",
+            "description": "Orbit family: Apollo, Amor, Aten or Atira.",
+            "constraints": {
+              "enum": [
+                "Apollo",
+                "Amor",
+                "Aten",
+                "Atira"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "found-per-year",
+      "title": "Astronomers now find about 3,000 near-Earth asteroids a year, almost all smaller than 140 m",
+      "description": "Near-Earth asteroids by year of first observation and size, 1980-2026 (2026 to mid-December). In 2025, 3,152 were found: 2,862 smaller than 140 m, 288 between 140 m and 1 km, and 2 of 1 km or more. (9 asteroids of unknown size are not shown.)",
+      "resources": [
+        "neas-found-per-year"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 360,
+        "transform": [
+          {
+            "filter": "toNumber(datum.year) >= 1980"
+          },
+          {
+            "fold": [
+              "size_under_140m",
+              "size_140m_to_1km",
+              "size_1km_plus"
+            ],
+            "as": [
+              "band",
+              "n"
+            ]
+          },
+          {
+            "calculate": "toNumber(datum.n)",
+            "as": "count"
+          },
+          {
+            "calculate": "{'size_under_140m':'Smaller than 140 m','size_140m_to_1km':'140 m to 1 km','size_1km_plus':'1 km or larger'}[datum.band]",
+            "as": "Size"
+          },
+          {
+            "calculate": "{'size_under_140m':3,'size_140m_to_1km':2,'size_1km_plus':1}[datum.band]",
+            "as": "order"
+          }
+        ],
+        "mark": {
+          "type": "bar"
+        },
+        "encoding": {
+          "x": {
+            "field": "year",
+            "type": "ordinal",
+            "title": null,
+            "axis": {
+              "labelAngle": 0,
+              "labelExpr": "toNumber(datum.label) % 5 === 0 ? datum.label : ''"
+            }
+          },
+          "y": {
+            "field": "count",
+            "type": "quantitative",
+            "title": "Asteroids first observed",
+            "stack": "zero"
+          },
+          "color": {
+            "field": "Size",
+            "type": "nominal",
+            "title": null,
+            "sort": [
+              "1 km or larger",
+              "140 m to 1 km",
+              "Smaller than 140 m"
+            ],
+            "scale": {
+              "range": [
+                "#111827",
+                "#4c6a92",
+                "#b8c2cf"
+              ]
+            }
+          },
+          "order": {
+            "field": "order"
+          },
+          "tooltip": [
+            {
+              "field": "year",
+              "title": "Year"
+            },
+            {
+              "field": "Size"
+            },
+            {
+              "field": "count",
+              "title": "Asteroids"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
