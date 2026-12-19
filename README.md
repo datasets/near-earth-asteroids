@@ -1,4 +1,4 @@
-Every known near-Earth asteroid, about 43,000, with when it was first seen, its size and whether it is potentially hazardous. Astronomers now find about 3,000 a year, up from 38 in 1990; almost all are smaller than 140 m. From NASA/JPL's Small-Body Database.
+Astronomers now find about 3,000 near-Earth asteroids a year, up from 38 in 1990, and almost all are smaller than 140 m. Every known near-Earth asteroid, about 43,000, with when it was first seen, its size and whether it is potentially hazardous. From NASA/JPL's Small-Body Database.
 
 Updated weekly from JPL (see Upkeep).
 
