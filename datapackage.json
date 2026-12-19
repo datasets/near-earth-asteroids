@@ -241,7 +241,7 @@
             "title": null,
             "axis": {
               "labelAngle": 0,
-              "labelExpr": "toNumber(datum.label) % 5 === 0 ? datum.label : ''"
+              "labelExpr": "toNumber(datum.label) % 10 === 0 ? datum.label : ''"
             }
           },
           "y": {
