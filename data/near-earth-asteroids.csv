@@ -7362,6 +7362,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2009 XL8,(2009 XL8),2009-12-15,22.60,,smaller than 140 m,false,Apollo
 2009 XP7,(2009 XP7),2009-12-15,24.00,,smaller than 140 m,false,Amor
 2009 XZ6,(2009 XZ6),2009-12-15,26.20,,smaller than 140 m,false,Apollo
+2010 JZ124,(2010 JZ124),2009-12-15,21.09,,140 m to 1 km,true,Apollo
 482049,482049 (2009 XG8),2009-12-15,18.81,,140 m to 1 km,false,Amor
 2009 YA,(2009 YA),2009-12-16,24.80,,smaller than 140 m,false,Apollo
 719002,719002 (2018 BN3),2009-12-16,20.35,,140 m to 1 km,false,Amor
@@ -7653,6 +7654,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2010 FZ80,(2010 FZ80),2010-03-28,20.33,0.867,140 m to 1 km,false,Apollo
 2010 GM23,(2010 GM23),2010-03-28,24.82,,smaller than 140 m,false,Apollo
 510055,510055 (2010 FH81),2010-03-30,21.46,0.200,140 m to 1 km,true,Apollo
+2010 FE80,(2010 FE80),2010-03-31,18.17,2.562,140 m to 1 km,true,Aten
 2010 GH7,(2010 GH7),2010-04-01,27.35,0.008,smaller than 140 m,false,Apollo
 458135,458135 (2010 GE25),2010-04-01,20.27,0.304,140 m to 1 km,false,Amor
 2010 GF25,(2010 GF25),2010-04-02,19.30,1.127,140 m to 1 km,false,Apollo
@@ -8636,6 +8638,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2019 VV,(2019 VV),2011-01-30,25.33,,smaller than 140 m,false,Aten
 2020 HS5,(2020 HS5),2011-01-30,20.24,,140 m to 1 km,false,Amor
 2021 PC10,(2021 PC10),2011-01-30,22.32,,smaller than 140 m,false,Amor
+2026 BU7,(2026 BU7),2011-01-30,24.44,,smaller than 140 m,false,Apollo
 448724,448724 (2011 BB45),2011-01-30,19.55,,140 m to 1 km,false,Amor
 606441,606441 (2017 YT5),2011-01-30,19.08,,140 m to 1 km,true,Amor
 672745,672745 (2014 WV363),2011-01-30,19.05,,140 m to 1 km,true,Apollo
@@ -9486,6 +9489,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2011 YW1,(2011 YW1),2011-12-18,19.75,,140 m to 1 km,false,Amor
 2011 YK6,(2011 YK6),2011-12-23,23.40,,smaller than 140 m,false,Apollo
 2016 WB10,(2016 WB10),2011-12-23,20.86,,140 m to 1 km,false,Apollo
+2022 MZ1,(2022 MZ1),2011-12-23,21.91,,140 m to 1 km,false,Apollo
 2011 YG6,(2011 YG6),2011-12-24,21.09,,140 m to 1 km,true,Apollo
 2011 YH6,(2011 YH6),2011-12-24,21.79,,140 m to 1 km,false,Amor
 2011 YJ6,(2011 YJ6),2011-12-24,23.90,,smaller than 140 m,false,Apollo
@@ -13879,6 +13883,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2017 GP5,(2017 GP5),2015-03-18,24.00,,smaller than 140 m,false,Amor
 2021 FP,(2021 FP),2015-03-18,22.84,,smaller than 140 m,false,Aten
 2022 MY3,(2022 MY3),2015-03-18,22.71,,smaller than 140 m,false,Amor
+2022 QC3,(2022 QC3),2015-03-18,21.79,,140 m to 1 km,false,Amor
 673675,673675 (2015 FM34),2015-03-18,22.50,,smaller than 140 m,false,Apollo
 2015 FC36,(2015 FC36),2015-03-19,18.79,,140 m to 1 km,false,Apollo
 2015 FG35,(2015 FG35),2015-03-19,25.30,,smaller than 140 m,false,Apollo
@@ -15831,6 +15836,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2016 GL134,(2016 GL134),2016-04-04,24.40,,smaller than 140 m,false,Amor
 2016 GM134,(2016 GM134),2016-04-04,26.11,,smaller than 140 m,false,Apollo
 2016 GM206,(2016 GM206),2016-04-04,20.00,,140 m to 1 km,false,Apollo
+2021 JH9,(2021 JH9),2016-04-04,20.45,,140 m to 1 km,false,Apollo
 2016 GB221,(2016 GB221),2016-04-05,21.89,,140 m to 1 km,false,Apollo
 2016 GF134,(2016 GF134),2016-04-05,24.70,,smaller than 140 m,false,Apollo
 2016 GF241,(2016 GF241),2016-04-05,23.30,,smaller than 140 m,false,Apollo
@@ -19124,7 +19130,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2018 AU11,(2018 AU11),2018-01-10,25.30,,smaller than 140 m,false,Aten
 2018 AZ3,(2018 AZ3),2018-01-10,25.00,,smaller than 140 m,false,Apollo
 2025 WH9,(2025 WH9),2018-01-10,21.75,,140 m to 1 km,false,Apollo
-2026 VN8,(2026 VN8),2018-01-10,19.16,,140 m to 1 km,false,Amor
+2026 VN8,(2026 VN8),2018-01-10,19.19,,140 m to 1 km,false,Amor
 2018 AE4,(2018 AE4),2018-01-11,24.70,,smaller than 140 m,false,Apollo
 2018 AM2,(2018 AM2),2018-01-11,25.80,,smaller than 140 m,false,Apollo
 2018 AN18,(2018 AN18),2018-01-11,19.77,,140 m to 1 km,false,Amor
@@ -20863,7 +20869,6 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2020 LE1,(2020 LE1),2019-01-02,21.59,,140 m to 1 km,false,Apollo
 2022 PK2,(2022 PK2),2019-01-02,19.59,,140 m to 1 km,false,Amor
 2022 WY7,(2022 WY7),2019-01-02,20.26,,140 m to 1 km,false,Amor
-2022 XW1,(2022 XW1),2019-01-02,25.17,,smaller than 140 m,false,Apollo
 2019 AA3,(2019 AA3),2019-01-03,25.30,,smaller than 140 m,false,Apollo
 2019 AB3,(2019 AB3),2019-01-03,24.62,,smaller than 140 m,false,Amor
 2019 AC3,(2019 AC3),2019-01-03,27.30,,smaller than 140 m,false,Apollo
@@ -20951,6 +20956,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2019 CT,(2019 CT),2019-01-08,23.80,,smaller than 140 m,false,Amor
 2019 CY,(2019 CY),2019-01-08,25.80,,smaller than 140 m,false,Amor
 2019 LP4,(2019 LP4),2019-01-08,19.59,,140 m to 1 km,false,Amor
+2022 XW1,(2022 XW1),2019-01-08,25.17,,smaller than 140 m,false,Apollo
 2019 AA9,(2019 AA9),2019-01-09,20.11,,140 m to 1 km,false,Apollo
 2019 AB9,(2019 AB9),2019-01-09,24.50,,smaller than 140 m,false,Amor
 2019 AF13,(2019 AF13),2019-01-09,23.80,,smaller than 140 m,false,Aten
@@ -21728,6 +21734,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2019 OV2,(2019 OV2),2019-05-30,20.49,,140 m to 1 km,false,Amor
 2019 QS3,(2019 QS3),2019-05-30,21.20,,140 m to 1 km,false,Amor
 2019 RD,(2019 RD),2019-05-30,19.40,,140 m to 1 km,false,Amor
+2023 BB4,(2023 BB4),2019-05-30,20.98,,140 m to 1 km,false,Amor
 2019 KG7,(2019 KG7),2019-05-31,19.90,,140 m to 1 km,false,Apollo
 2019 KJ4,(2019 KJ4),2019-05-31,27.40,,smaller than 140 m,false,Aten
 2019 KK4,(2019 KK4),2019-05-31,22.80,,smaller than 140 m,false,Apollo
@@ -26866,7 +26873,6 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2021 JD1,(2021 JD1),2021-05-03,24.27,,smaller than 140 m,false,Apollo
 2021 JE1,(2021 JE1),2021-05-03,26.61,,smaller than 140 m,false,Apollo
 2021 JH1,(2021 JH1),2021-05-03,21.75,,140 m to 1 km,false,Amor
-2021 JH9,(2021 JH9),2021-05-03,20.45,,140 m to 1 km,false,Apollo
 2021 JM1,(2021 JM1),2021-05-03,27.30,,smaller than 140 m,false,Apollo
 2021 JV,(2021 JV),2021-05-03,27.45,,smaller than 140 m,false,Apollo
 2021 JV1,(2021 JV1),2021-05-03,21.41,,140 m to 1 km,false,Amor
@@ -28840,6 +28846,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2022 AZ4,(2022 AZ4),2022-01-08,23.09,,smaller than 140 m,false,Apollo
 2022 BA1,(2022 BA1),2022-01-08,22.58,,smaller than 140 m,false,Apollo
 2022 BH1,(2022 BH1),2022-01-08,20.91,,140 m to 1 km,true,Apollo
+2025 TY2,(2025 TY2),2022-01-08,20.31,,140 m to 1 km,false,Apollo
 2022 AB4,(2022 AB4),2022-01-09,26.79,,smaller than 140 m,false,Apollo
 2022 AC4,(2022 AC4),2022-01-09,29.08,,smaller than 140 m,false,Apollo
 2022 AD4,(2022 AD4),2022-01-09,27.56,,smaller than 140 m,false,Aten
@@ -30005,7 +30012,6 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2022 MU1,(2022 MU1),2022-06-23,24.63,,smaller than 140 m,false,Aten
 2022 MF2,(2022 MF2),2022-06-24,26.13,,smaller than 140 m,false,Aten
 2022 MN2,(2022 MN2),2022-06-24,21.58,,140 m to 1 km,false,Apollo
-2022 MZ1,(2022 MZ1),2022-06-24,21.91,,140 m to 1 km,false,Apollo
 2022 OQ1,(2022 OQ1),2022-06-24,21.42,,140 m to 1 km,false,Apollo
 2022 MD4,(2022 MD4),2022-06-25,19.18,,140 m to 1 km,false,Apollo
 2022 MJ3,(2022 MJ3),2022-06-26,29.56,,smaller than 140 m,false,Apollo
@@ -30262,7 +30268,6 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2022 QC1,(2022 QC1),2022-08-20,25.28,,smaller than 140 m,false,Apollo
 2022 QC2,(2022 QC2),2022-08-20,25.60,,smaller than 140 m,false,Amor
 2022 QC265,(2022 QC265),2022-08-20,29.60,,smaller than 140 m,false,Apollo
-2022 QC3,(2022 QC3),2022-08-20,21.79,,140 m to 1 km,false,Amor
 2022 QD1,(2022 QD1),2022-08-20,23.24,,smaller than 140 m,false,Apollo
 2022 QN2,(2022 QN2),2022-08-20,25.36,,smaller than 140 m,false,Amor
 2022 QT1,(2022 QT1),2022-08-20,24.50,,smaller than 140 m,false,Apollo
@@ -31274,11 +31279,11 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2022 WP1,(2022 WP1),2022-11-02,23.28,,smaller than 140 m,false,Amor
 2022 VF1,(2022 VF1),2022-11-05,22.29,,smaller than 140 m,false,Apollo
 2022 WK,(2022 WK),2022-11-06,23.50,,smaller than 140 m,false,Apollo
+2022 VD2,(2022 VD2),2022-11-07,25.76,,smaller than 140 m,false,Apollo
 2022 WV2,(2022 WV2),2022-11-07,24.85,,smaller than 140 m,false,Apollo
 2022 VL1,(2022 VL1),2022-11-08,26.82,,smaller than 140 m,false,Apollo
 2022 VW3,(2022 VW3),2022-11-08,24.11,,smaller than 140 m,false,Amor
 2022 WX3,(2022 WX3),2022-11-08,25.80,,smaller than 140 m,false,Aten
-2022 VD2,(2022 VD2),2022-11-11,25.76,,smaller than 140 m,false,Apollo
 2022 VK1,(2022 VK1),2022-11-11,22.24,,smaller than 140 m,false,Apollo
 2022 VQ1,(2022 VQ1),2022-11-11,25.91,,smaller than 140 m,false,Apollo
 2022 VZ1,(2022 VZ1),2022-11-11,23.34,,smaller than 140 m,false,Apollo
@@ -31861,7 +31866,6 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2023 BZ1,(2023 BZ1),2023-01-23,26.02,,smaller than 140 m,false,Apollo
 2023 CQ1,(2023 CQ1),2023-01-23,23.97,,smaller than 140 m,false,Amor
 2023 BA6,(2023 BA6),2023-01-24,23.66,,smaller than 140 m,false,Apollo
-2023 BB4,(2023 BB4),2023-01-24,20.98,,140 m to 1 km,false,Amor
 2023 BE2,(2023 BE2),2023-01-24,28.21,,smaller than 140 m,false,Apollo
 2023 BH2,(2023 BH2),2023-01-24,27.45,,smaller than 140 m,false,Apollo
 2023 BK5,(2023 BK5),2023-01-24,23.77,,smaller than 140 m,false,Apollo
@@ -39717,7 +39721,6 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2025 TW2,(2025 TW2),2025-10-02,25.00,,smaller than 140 m,false,Amor
 2025 TX1,(2025 TX1),2025-10-02,24.56,,smaller than 140 m,false,Amor
 2025 TX2,(2025 TX2),2025-10-02,25.70,,smaller than 140 m,false,Apollo
-2025 TY2,(2025 TY2),2025-10-02,20.31,,140 m to 1 km,false,Apollo
 2025 UR101,(2025 UR101),2025-10-02,24.09,,smaller than 140 m,false,Amor
 2025 TM2,(2025 TM2),2025-10-03,23.86,,smaller than 140 m,false,Amor
 2025 TP1,(2025 TP1),2025-10-03,27.52,,smaller than 140 m,false,Apollo
@@ -40904,7 +40907,6 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 BC7,(2026 BC7),2026-01-27,22.67,,smaller than 140 m,false,Apollo
 2026 BD7,(2026 BD7),2026-01-27,26.25,,smaller than 140 m,false,Apollo
 2026 BN6,(2026 BN6),2026-01-27,27.18,,smaller than 140 m,false,Apollo
-2026 BU7,(2026 BU7),2026-01-27,24.44,,smaller than 140 m,false,Apollo
 2026 BX8,(2026 BX8),2026-01-27,24.12,,smaller than 140 m,false,Apollo
 2026 BB9,(2026 BB9),2026-01-28,25.11,,smaller than 140 m,false,Apollo
 2026 BN8,(2026 BN8),2026-01-28,27.11,,smaller than 140 m,false,Apollo
@@ -41038,6 +41040,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 DG19,(2026 DG19),2026-02-17,21.80,,140 m to 1 km,false,Apollo
 2026 DT14,(2026 DT14),2026-02-17,22.05,,smaller than 140 m,false,Apollo
 2026 DV,(2026 DV),2026-02-17,22.31,,smaller than 140 m,false,Apollo
+2026 DW93,(2026 DW93),2026-02-17,26.28,,smaller than 140 m,false,Amor
 2026 DF1,(2026 DF1),2026-02-18,22.28,,smaller than 140 m,false,Amor
 2026 DT,(2026 DT),2026-02-18,27.85,,smaller than 140 m,false,Apollo
 2026 DU,(2026 DU),2026-02-18,26.42,,smaller than 140 m,false,Apollo
@@ -41870,7 +41873,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 LO4,(2026 LO4),2026-06-07,18.98,,140 m to 1 km,false,Atira
 2026 LZ,(2026 LZ),2026-06-07,22.61,,smaller than 140 m,false,Amor
 2026 LB1,(2026 LB1),2026-06-08,29.77,,smaller than 140 m,false,Apollo
-2026 LJ2,(2026 LJ2),2026-06-08,18.89,,140 m to 1 km,false,Amor
+2026 LJ2,(2026 LJ2),2026-06-08,18.88,,140 m to 1 km,false,Amor
 2026 LL1,(2026 LL1),2026-06-08,24.84,,smaller than 140 m,false,Amor
 2026 LV1,(2026 LV1),2026-06-08,20.41,,140 m to 1 km,false,Amor
 2026 LW,(2026 LW),2026-06-08,25.52,,smaller than 140 m,false,Aten
@@ -42110,7 +42113,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 PS6,(2026 PS6),2026-07-20,21.50,,140 m to 1 km,false,Amor
 2026 PX,(2026 PX),2026-07-20,25.67,,smaller than 140 m,false,Apollo
 2026 OA4,(2026 OA4),2026-07-22,21.25,,140 m to 1 km,false,Apollo
-2026 OG16,(2026 OG16),2026-07-22,19.21,,140 m to 1 km,false,Amor
+2026 OG16,(2026 OG16),2026-07-22,19.25,,140 m to 1 km,false,Amor
 2026 OQ1,(2026 OQ1),2026-07-22,28.56,,smaller than 140 m,false,Amor
 2026 OA3,(2026 OA3),2026-07-23,25.93,,smaller than 140 m,false,Apollo
 2026 ON3,(2026 ON3),2026-07-23,24.00,,smaller than 140 m,false,Amor
@@ -42120,7 +42123,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 OG3,(2026 OG3),2026-07-24,25.35,,smaller than 140 m,false,Amor
 2026 PD7,(2026 PD7),2026-07-24,21.94,,140 m to 1 km,false,Amor
 2026 OK4,(2026 OK4),2026-07-25,26.86,,smaller than 140 m,false,Apollo
-2026 OL4,(2026 OL4),2026-07-25,21.73,,140 m to 1 km,false,Amor
+2026 OL4,(2026 OL4),2026-07-25,21.75,,140 m to 1 km,false,Amor
 2026 OV3,(2026 OV3),2026-07-25,22.97,,smaller than 140 m,false,Apollo
 2026 OW3,(2026 OW3),2026-07-25,27.14,,smaller than 140 m,false,Apollo
 2026 OB5,(2026 OB5),2026-07-26,21.70,,140 m to 1 km,false,Amor
@@ -42308,7 +42311,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 RB2,(2026 RB2),2026-09-04,24.20,,smaller than 140 m,false,Apollo
 2026 RC1,(2026 RC1),2026-09-04,22.74,,smaller than 140 m,false,Amor
 2026 RD2,(2026 RD2),2026-09-04,23.65,,smaller than 140 m,false,Amor
-2026 RH2,(2026 RH2),2026-09-04,22.39,,smaller than 140 m,false,Amor
+2026 RH2,(2026 RH2),2026-09-04,22.40,,smaller than 140 m,false,Amor
 2026 RK1,(2026 RK1),2026-09-04,24.07,,smaller than 140 m,false,Apollo
 2026 RL165,(2026 RL165),2026-09-04,24.03,,smaller than 140 m,false,Amor
 2026 RP,(2026 RP),2026-09-04,23.18,,smaller than 140 m,false,Aten
@@ -42536,7 +42539,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 SQ7,(2026 SQ7),2026-09-18,22.59,,smaller than 140 m,false,Amor
 2026 SR,(2026 SR),2026-09-18,27.65,,smaller than 140 m,false,Amor
 2026 SR2,(2026 SR2),2026-09-18,28.11,,smaller than 140 m,false,Apollo
-2026 SR7,(2026 SR7),2026-09-18,21.70,,140 m to 1 km,false,Amor
+2026 SR7,(2026 SR7),2026-09-18,21.72,,140 m to 1 km,false,Amor
 2026 SS7,(2026 SS7),2026-09-18,27.92,,smaller than 140 m,false,Apollo
 2026 ST7,(2026 ST7),2026-09-18,23.92,,smaller than 140 m,false,Amor
 2026 SU,(2026 SU),2026-09-18,27.53,,smaller than 140 m,false,Amor
@@ -42697,7 +42700,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 TS7,(2026 TS7),2026-10-05,23.06,,smaller than 140 m,false,Amor
 2026 TT3,(2026 TT3),2026-10-05,24.38,,smaller than 140 m,false,Apollo
 2026 TU2,(2026 TU2),2026-10-05,28.49,,smaller than 140 m,false,Apollo
-2026 TV7,(2026 TV7),2026-10-05,21.54,,140 m to 1 km,false,Amor
+2026 TV7,(2026 TV7),2026-10-05,21.56,,140 m to 1 km,false,Amor
 2026 TX2,(2026 TX2),2026-10-05,25.84,,smaller than 140 m,false,Apollo
 2026 TZ2,(2026 TZ2),2026-10-05,26.67,,smaller than 140 m,false,Apollo
 2026 XX5,(2026 XX5),2026-10-05,22.51,,smaller than 140 m,false,Amor
@@ -42775,7 +42778,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 TV8,(2026 TV8),2026-10-09,25.77,,smaller than 140 m,false,Apollo
 2026 TY95,(2026 TY95),2026-10-09,23.38,,smaller than 140 m,false,Amor
 2026 TM35,(2026 TM35),2026-10-10,27.58,,smaller than 140 m,false,Apollo
-2026 TO152,(2026 TO152),2026-10-10,21.73,,140 m to 1 km,false,Amor
+2026 TO152,(2026 TO152),2026-10-10,21.81,,140 m to 1 km,false,Amor
 2026 TO35,(2026 TO35),2026-10-10,24.59,,smaller than 140 m,false,Amor
 2026 TA151,(2026 TA151),2026-10-11,23.30,,smaller than 140 m,false,Amor
 2026 TA69,(2026 TA69),2026-10-11,25.38,,smaller than 140 m,false,Apollo
@@ -42786,7 +42789,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 TM67,(2026 TM67),2026-10-11,24.07,,smaller than 140 m,false,Apollo
 2026 TM95,(2026 TM95),2026-10-11,23.62,,smaller than 140 m,false,Amor
 2026 TN67,(2026 TN67),2026-10-11,25.55,,smaller than 140 m,false,Apollo
-2026 TN95,(2026 TN95),2026-10-11,23.86,,smaller than 140 m,false,Amor
+2026 TN95,(2026 TN95),2026-10-11,23.83,,smaller than 140 m,false,Amor
 2026 TP35,(2026 TP35),2026-10-11,28.83,,smaller than 140 m,false,Apollo
 2026 TX84,(2026 TX84),2026-10-11,25.94,,smaller than 140 m,false,Apollo
 2026 TY85,(2026 TY85),2026-10-11,25.54,,smaller than 140 m,false,Apollo
@@ -42855,7 +42858,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 UN3,(2026 UN3),2026-10-29,27.54,,smaller than 140 m,false,Apollo
 2026 UO3,(2026 UO3),2026-10-29,26.65,,smaller than 140 m,false,Apollo
 2026 UP3,(2026 UP3),2026-10-30,25.54,,smaller than 140 m,false,Aten
-2026 UR3,(2026 UR3),2026-10-30,24.04,,smaller than 140 m,false,Apollo
+2026 UR3,(2026 UR3),2026-10-30,24.03,,smaller than 140 m,false,Apollo
 2026 UT3,(2026 UT3),2026-10-30,24.12,,smaller than 140 m,false,Apollo
 2026 VL,(2026 VL),2026-10-31,24.31,,smaller than 140 m,false,Amor
 2026 VA,(2026 VA),2026-11-01,25.57,,smaller than 140 m,false,Apollo
@@ -42871,7 +42874,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 VW7,(2026 VW7),2026-11-01,30.85,,smaller than 140 m,false,Apollo
 2026 VA2,(2026 VA2),2026-11-02,24.52,,smaller than 140 m,false,Apollo
 2026 VA3,(2026 VA3),2026-11-02,21.90,,140 m to 1 km,false,Amor
-2026 VC,(2026 VC),2026-11-02,26.25,,smaller than 140 m,false,Apollo
+2026 VC,(2026 VC),2026-11-02,26.24,,smaller than 140 m,false,Apollo
 2026 VD,(2026 VD),2026-11-02,24.68,,smaller than 140 m,false,Amor
 2026 VD4,(2026 VD4),2026-11-02,20.59,,140 m to 1 km,false,Amor
 2026 VE3,(2026 VE3),2026-11-02,28.49,,smaller than 140 m,false,Aten
@@ -42898,7 +42901,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 VG1,(2026 VG1),2026-11-03,27.63,,smaller than 140 m,false,Aten
 2026 VG3,(2026 VG3),2026-11-03,27.54,,smaller than 140 m,false,Apollo
 2026 VH3,(2026 VH3),2026-11-03,24.28,,smaller than 140 m,false,Apollo
-2026 VH5,(2026 VH5),2026-11-03,20.53,,140 m to 1 km,false,Apollo
+2026 VH5,(2026 VH5),2026-11-03,20.52,,140 m to 1 km,false,Apollo
 2026 VH6,(2026 VH6),2026-11-03,20.43,,140 m to 1 km,false,Apollo
 2026 VJ,(2026 VJ),2026-11-03,25.40,,smaller than 140 m,false,Aten
 2026 VJ3,(2026 VJ3),2026-11-03,24.12,,smaller than 140 m,false,Apollo
@@ -42931,7 +42934,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 VS3,(2026 VS3),2026-11-03,27.80,,smaller than 140 m,false,Apollo
 2026 VS4,(2026 VS4),2026-11-03,29.38,,smaller than 140 m,false,Apollo
 2026 VT2,(2026 VT2),2026-11-03,26.48,,smaller than 140 m,false,Amor
-2026 VU,(2026 VU),2026-11-03,30.10,,smaller than 140 m,false,Apollo
+2026 VU,(2026 VU),2026-11-03,30.08,,smaller than 140 m,false,Apollo
 2026 VU1,(2026 VU1),2026-11-03,26.48,,smaller than 140 m,false,Apollo
 2026 VU2,(2026 VU2),2026-11-03,26.10,,smaller than 140 m,false,Apollo
 2026 VU5,(2026 VU5),2026-11-03,19.93,,140 m to 1 km,false,Apollo
@@ -42940,12 +42943,12 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 VV6,(2026 VV6),2026-11-03,24.42,,smaller than 140 m,false,Amor
 2026 VX,(2026 VX),2026-11-03,27.03,,smaller than 140 m,false,Apollo
 2026 VX1,(2026 VX1),2026-11-03,27.73,,smaller than 140 m,false,Apollo
-2026 VX3,(2026 VX3),2026-11-03,21.52,,140 m to 1 km,true,Amor
+2026 VX3,(2026 VX3),2026-11-03,21.51,,140 m to 1 km,true,Amor
 2026 VY,(2026 VY),2026-11-03,26.46,,smaller than 140 m,false,Apollo
 2026 VY1,(2026 VY1),2026-11-03,26.27,,smaller than 140 m,false,Apollo
 2026 VZ1,(2026 VZ1),2026-11-03,22.11,,smaller than 140 m,false,Amor
 2026 VZ5,(2026 VZ5),2026-11-03,22.18,,smaller than 140 m,false,Amor
-2026 WC2,(2026 WC2),2026-11-03,21.62,,140 m to 1 km,true,Apollo
+2026 WC2,(2026 WC2),2026-11-03,21.65,,140 m to 1 km,true,Apollo
 2026 VA10,(2026 VA10),2026-11-04,26.20,,smaller than 140 m,false,Apollo
 2026 VA11,(2026 VA11),2026-11-04,27.24,,smaller than 140 m,false,Apollo
 2026 VA4,(2026 VA4),2026-11-04,22.58,,smaller than 140 m,false,Amor
@@ -42982,7 +42985,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 VZ6,(2026 VZ6),2026-11-04,22.05,,smaller than 140 m,false,Apollo
 2026 VA6,(2026 VA6),2026-11-05,24.99,,smaller than 140 m,false,Aten
 2026 VA8,(2026 VA8),2026-11-05,22.47,,smaller than 140 m,false,Apollo
-2026 VB16,(2026 VB16),2026-11-05,20.20,,140 m to 1 km,false,Amor
+2026 VB16,(2026 VB16),2026-11-05,20.18,,140 m to 1 km,false,Amor
 2026 VB5,(2026 VB5),2026-11-05,25.87,,smaller than 140 m,false,Apollo
 2026 VC3,(2026 VC3),2026-11-05,24.17,,smaller than 140 m,false,Apollo
 2026 VC5,(2026 VC5),2026-11-05,25.39,,smaller than 140 m,false,Amor
@@ -43008,12 +43011,12 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 VZ4,(2026 VZ4),2026-11-05,27.39,,smaller than 140 m,false,Aten
 2026 VB7,(2026 VB7),2026-11-06,25.32,,smaller than 140 m,false,Amor
 2026 VD12,(2026 VD12),2026-11-06,23.66,,smaller than 140 m,false,Amor
-2026 VJ7,(2026 VJ7),2026-11-06,20.77,,140 m to 1 km,false,Amor
+2026 VJ7,(2026 VJ7),2026-11-06,20.80,,140 m to 1 km,false,Amor
 2026 VL5,(2026 VL5),2026-11-06,30.77,,smaller than 140 m,false,Apollo
 2026 VN4,(2026 VN4),2026-11-06,27.40,,smaller than 140 m,false,Apollo
 2026 VV5,(2026 VV5),2026-11-06,24.32,,smaller than 140 m,false,Apollo
 2026 VW4,(2026 VW4),2026-11-06,28.03,,smaller than 140 m,false,Apollo
-2026 VX12,(2026 VX12),2026-11-06,21.09,,140 m to 1 km,false,Apollo
+2026 VX12,(2026 VX12),2026-11-06,21.10,,140 m to 1 km,false,Apollo
 2026 WQ2,(2026 WQ2),2026-11-06,25.64,,smaller than 140 m,false,Apollo
 2026 VC6,(2026 VC6),2026-11-07,26.98,,smaller than 140 m,false,Apollo
 2026 VD9,(2026 VD9),2026-11-07,25.23,,smaller than 140 m,false,Apollo
@@ -43034,7 +43037,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 VQ8,(2026 VQ8),2026-11-08,23.34,,smaller than 140 m,false,Apollo
 2026 VS6,(2026 VS6),2026-11-08,27.39,,smaller than 140 m,false,Apollo
 2026 VT7,(2026 VT7),2026-11-08,22.15,,smaller than 140 m,false,Aten
-2026 VV7,(2026 VV7),2026-11-08,22.68,,smaller than 140 m,false,Amor
+2026 VV7,(2026 VV7),2026-11-08,22.65,,smaller than 140 m,false,Amor
 2026 VV8,(2026 VV8),2026-11-08,26.23,,smaller than 140 m,false,Apollo
 2026 VY6,(2026 VY6),2026-11-08,26.62,,smaller than 140 m,false,Apollo
 2026 VY8,(2026 VY8),2026-11-08,25.68,,smaller than 140 m,false,Apollo
@@ -43058,7 +43061,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 VZ7,(2026 VZ7),2026-11-09,22.13,,smaller than 140 m,false,Amor
 2026 VA16,(2026 VA16),2026-11-10,27.54,,smaller than 140 m,false,Aten
 2026 VA9,(2026 VA9),2026-11-10,22.03,,smaller than 140 m,false,Amor
-2026 VB10,(2026 VB10),2026-11-10,22.49,,smaller than 140 m,false,Apollo
+2026 VB10,(2026 VB10),2026-11-10,22.48,,smaller than 140 m,false,Apollo
 2026 VB13,(2026 VB13),2026-11-10,25.26,,smaller than 140 m,false,Apollo
 2026 VC16,(2026 VC16),2026-11-10,21.46,,140 m to 1 km,false,Amor
 2026 VC9,(2026 VC9),2026-11-10,26.31,,smaller than 140 m,false,Aten
@@ -43074,7 +43077,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 VP12,(2026 VP12),2026-11-10,25.13,,smaller than 140 m,false,Apollo
 2026 VP8,(2026 VP8),2026-11-10,27.29,,smaller than 140 m,false,Aten
 2026 VR8,(2026 VR8),2026-11-10,25.24,,smaller than 140 m,false,Apollo
-2026 VT11,(2026 VT11),2026-11-10,23.11,,smaller than 140 m,false,Apollo
+2026 VT11,(2026 VT11),2026-11-10,23.10,,smaller than 140 m,false,Apollo
 2026 VT15,(2026 VT15),2026-11-10,25.03,,smaller than 140 m,false,Amor
 2026 VV11,(2026 VV11),2026-11-10,24.80,,smaller than 140 m,false,Apollo
 2026 VV15,(2026 VV15),2026-11-10,26.06,,smaller than 140 m,false,Apollo
@@ -43095,7 +43098,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 VY11,(2026 VY11),2026-11-11,28.35,,smaller than 140 m,false,Apollo
 2026 VZ15,(2026 VZ15),2026-11-11,25.71,,smaller than 140 m,false,Amor
 2026 VA13,(2026 VA13),2026-11-12,24.26,,smaller than 140 m,false,Apollo
-2026 VE19,(2026 VE19),2026-11-12,21.92,,140 m to 1 km,false,Amor
+2026 VE19,(2026 VE19),2026-11-12,21.90,,140 m to 1 km,false,Amor
 2026 VF13,(2026 VF13),2026-11-12,27.12,,smaller than 140 m,false,Amor
 2026 VH13,(2026 VH13),2026-11-12,25.88,,smaller than 140 m,false,Apollo
 2026 VJ13,(2026 VJ13),2026-11-12,27.24,,smaller than 140 m,false,Apollo
@@ -43114,17 +43117,17 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 VE16,(2026 VE16),2026-11-13,26.28,,smaller than 140 m,false,Apollo
 2026 VH14,(2026 VH14),2026-11-13,25.67,,smaller than 140 m,false,Apollo
 2026 VH18,(2026 VH18),2026-11-13,24.52,,smaller than 140 m,false,Amor
-2026 VL18,(2026 VL18),2026-11-13,23.06,,smaller than 140 m,false,Apollo
+2026 VL18,(2026 VL18),2026-11-13,23.05,,smaller than 140 m,false,Apollo
 2026 VM16,(2026 VM16),2026-11-13,26.48,,smaller than 140 m,false,Apollo
 2026 VN16,(2026 VN16),2026-11-13,24.41,,smaller than 140 m,false,Amor
 2026 VU15,(2026 VU15),2026-11-13,26.56,,smaller than 140 m,false,Apollo
 2026 VW16,(2026 VW16),2026-11-13,26.59,,smaller than 140 m,false,Amor
 2026 VY15,(2026 VY15),2026-11-13,25.47,,smaller than 140 m,false,Apollo
-2026 WE1,(2026 WE1),2026-11-13,23.95,,smaller than 140 m,false,Apollo
+2026 WE1,(2026 WE1),2026-11-13,23.98,,smaller than 140 m,false,Apollo
 2026 VA19,(2026 VA19),2026-11-14,22.69,,smaller than 140 m,false,Amor
 2026 VB19,(2026 VB19),2026-11-14,22.82,,smaller than 140 m,false,Amor
 2026 VD18,(2026 VD18),2026-11-14,23.99,,smaller than 140 m,false,Apollo
-2026 VE24,(2026 VE24),2026-11-14,21.72,,140 m to 1 km,false,Amor
+2026 VE24,(2026 VE24),2026-11-14,21.76,,140 m to 1 km,false,Amor
 2026 VF18,(2026 VF18),2026-11-14,26.69,,smaller than 140 m,false,Apollo
 2026 VG19,(2026 VG19),2026-11-14,24.14,,smaller than 140 m,false,Amor
 2026 VN19,(2026 VN19),2026-11-14,24.56,,smaller than 140 m,false,Apollo
@@ -43159,7 +43162,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 WH3,(2026 WH3),2026-11-18,20.17,,140 m to 1 km,false,Apollo
 2026 WL1,(2026 WL1),2026-11-18,25.30,,smaller than 140 m,false,Apollo
 2026 WQ,(2026 WQ),2026-11-18,22.75,,smaller than 140 m,false,Amor
-2026 WT2,(2026 WT2),2026-11-18,20.48,,140 m to 1 km,false,Apollo
+2026 WT2,(2026 WT2),2026-11-18,20.50,,140 m to 1 km,false,Apollo
 2026 WY,(2026 WY),2026-11-18,25.01,,smaller than 140 m,false,Apollo
 2026 WA1,(2026 WA1),2026-11-19,29.41,,smaller than 140 m,false,Apollo
 2026 WB1,(2026 WB1),2026-11-19,27.99,,smaller than 140 m,false,Apollo
@@ -43199,12 +43202,12 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 WQ1,(2026 WQ1),2026-11-20,26.54,,smaller than 140 m,false,Apollo
 2026 WS1,(2026 WS1),2026-11-20,26.08,,smaller than 140 m,false,Amor
 2026 XD1,(2026 XD1),2026-11-20,22.68,,smaller than 140 m,false,Apollo
-2026 WF2,(2026 WF2),2026-11-21,18.30,,140 m to 1 km,false,Apollo
+2026 WF2,(2026 WF2),2026-11-21,18.34,,140 m to 1 km,false,Apollo
 2026 WN2,(2026 WN2),2026-11-21,24.83,,smaller than 140 m,false,Apollo
 2026 WW1,(2026 WW1),2026-11-21,22.47,,smaller than 140 m,false,Apollo
-2026 XX2,(2026 XX2),2026-11-21,22.14,,smaller than 140 m,false,Aten
+2026 XX2,(2026 XX2),2026-11-21,22.16,,smaller than 140 m,false,Aten
 2026 WY1,(2026 WY1),2026-11-22,21.56,,140 m to 1 km,true,Apollo
-2026 XL3,(2026 XL3),2026-11-25,20.46,,140 m to 1 km,false,Apollo
+2026 XL3,(2026 XL3),2026-11-25,20.43,,140 m to 1 km,false,Apollo
 2026 WP3,(2026 WP3),2026-11-26,24.41,,smaller than 140 m,false,Apollo
 2026 WC4,(2026 WC4),2026-11-27,21.27,,140 m to 1 km,false,Apollo
 2026 WH4,(2026 WH4),2026-11-27,25.67,,smaller than 140 m,false,Apollo
@@ -43216,10 +43219,10 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 WU3,(2026 WU3),2026-11-27,22.13,,smaller than 140 m,false,Apollo
 2026 XD,(2026 XD),2026-11-27,25.25,,smaller than 140 m,false,Apollo
 2026 WB4,(2026 WB4),2026-11-28,26.72,,smaller than 140 m,false,Aten
-2026 WD4,(2026 WD4),2026-11-28,24.63,,smaller than 140 m,false,Apollo
+2026 WD4,(2026 WD4),2026-11-28,24.75,,smaller than 140 m,false,Apollo
 2026 WK10,(2026 WK10),2026-11-28,23.21,,smaller than 140 m,false,Amor
 2026 WS4,(2026 WS4),2026-11-28,24.15,,smaller than 140 m,false,Apollo
-2026 WU5,(2026 WU5),2026-11-28,25.08,,smaller than 140 m,false,Apollo
+2026 WU5,(2026 WU5),2026-11-28,25.10,,smaller than 140 m,false,Apollo
 2026 WX3,(2026 WX3),2026-11-28,27.87,,smaller than 140 m,false,Apollo
 2026 WY3,(2026 WY3),2026-11-28,25.64,,smaller than 140 m,false,Apollo
 2026 WY4,(2026 WY4),2026-11-28,27.49,,smaller than 140 m,false,Apollo
@@ -43236,7 +43239,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 WQ4,(2026 WQ4),2026-11-29,24.96,,smaller than 140 m,false,Apollo
 2026 WR4,(2026 WR4),2026-11-29,26.41,,smaller than 140 m,false,Amor
 2026 WU4,(2026 WU4),2026-11-29,25.66,,smaller than 140 m,false,Amor
-2026 WX5,(2026 WX5),2026-11-29,21.65,,140 m to 1 km,true,Apollo
+2026 WX5,(2026 WX5),2026-11-29,21.75,,140 m to 1 km,true,Apollo
 2026 WY5,(2026 WY5),2026-11-29,21.32,,140 m to 1 km,true,Apollo
 2026 XE,(2026 XE),2026-11-29,27.47,,smaller than 140 m,false,Aten
 2026 XK,(2026 XK),2026-11-29,27.79,,smaller than 140 m,false,Apollo
@@ -43244,7 +43247,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 XS,(2026 XS),2026-11-29,25.87,,smaller than 140 m,false,Apollo
 2026 WA5,(2026 WA5),2026-11-30,28.19,,smaller than 140 m,false,Apollo
 2026 WB5,(2026 WB5),2026-11-30,26.57,,smaller than 140 m,false,Amor
-2026 WB6,(2026 WB6),2026-11-30,25.93,,smaller than 140 m,false,Amor
+2026 WB6,(2026 WB6),2026-11-30,25.95,,smaller than 140 m,false,Amor
 2026 WC5,(2026 WC5),2026-11-30,25.99,,smaller than 140 m,false,Apollo
 2026 WD5,(2026 WD5),2026-11-30,26.71,,smaller than 140 m,false,Apollo
 2026 WE5,(2026 WE5),2026-11-30,24.86,,smaller than 140 m,false,Apollo
@@ -43270,7 +43273,7 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 XY1,(2026 XY1),2026-11-30,22.16,,smaller than 140 m,false,Apollo
 2026 XA1,(2026 XA1),2026-12-01,21.98,,140 m to 1 km,true,Apollo
 2026 XC,(2026 XC),2026-12-01,22.31,,smaller than 140 m,false,Amor
-2026 XC10,(2026 XC10),2026-12-01,26.83,,smaller than 140 m,false,Apollo
+2026 XC10,(2026 XC10),2026-12-01,26.79,,smaller than 140 m,false,Apollo
 2026 XC2,(2026 XC2),2026-12-01,23.70,,smaller than 140 m,false,Amor
 2026 XF,(2026 XF),2026-12-01,22.10,,smaller than 140 m,false,Apollo
 2026 XG,(2026 XG),2026-12-01,23.85,,smaller than 140 m,false,Amor
@@ -43283,22 +43286,22 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 XO,(2026 XO),2026-12-01,25.87,,smaller than 140 m,false,Amor
 2026 XQ,(2026 XQ),2026-12-01,24.76,,smaller than 140 m,false,Apollo
 2026 XR5,(2026 XR5),2026-12-01,24.94,,smaller than 140 m,false,Amor
-2026 XV4,(2026 XV4),2026-12-01,23.61,,smaller than 140 m,false,Aten
+2026 XV4,(2026 XV4),2026-12-01,23.60,,smaller than 140 m,false,Aten
 2026 XW1,(2026 XW1),2026-12-01,21.34,,140 m to 1 km,false,Amor
-2026 XW2,(2026 XW2),2026-12-01,25.10,,smaller than 140 m,false,Apollo
+2026 XW2,(2026 XW2),2026-12-01,25.09,,smaller than 140 m,false,Apollo
 2026 XC1,(2026 XC1),2026-12-02,29.69,,smaller than 140 m,false,Apollo
-2026 XE1,(2026 XE1),2026-12-02,25.54,,smaller than 140 m,false,Amor
+2026 XE1,(2026 XE1),2026-12-02,25.56,,smaller than 140 m,false,Amor
 2026 XE7,(2026 XE7),2026-12-02,25.76,,smaller than 140 m,false,Apollo
 2026 XP,(2026 XP),2026-12-02,25.35,,smaller than 140 m,false,Apollo
 2026 XP1,(2026 XP1),2026-12-02,25.66,,smaller than 140 m,false,Apollo
 2026 XQ5,(2026 XQ5),2026-12-02,27.65,,smaller than 140 m,false,Aten
 2026 XT,(2026 XT),2026-12-02,29.08,,smaller than 140 m,false,Apollo
-2026 XT6,(2026 XT6),2026-12-02,26.16,,smaller than 140 m,false,Apollo
+2026 XT6,(2026 XT6),2026-12-02,26.12,,smaller than 140 m,false,Apollo
 2026 XV,(2026 XV),2026-12-02,25.67,,smaller than 140 m,false,Apollo
 2026 XY,(2026 XY),2026-12-02,24.92,,smaller than 140 m,false,Apollo
 2026 XZ,(2026 XZ),2026-12-02,27.05,,smaller than 140 m,false,Aten
-2026 XE2,(2026 XE2),2026-12-03,25.23,,smaller than 140 m,false,Apollo
-2026 XH1,(2026 XH1),2026-12-03,26.58,,smaller than 140 m,false,Apollo
+2026 XE2,(2026 XE2),2026-12-03,25.30,,smaller than 140 m,false,Apollo
+2026 XH1,(2026 XH1),2026-12-03,26.59,,smaller than 140 m,false,Apollo
 2026 XU2,(2026 XU2),2026-12-03,21.91,,140 m to 1 km,false,Amor
 2026 XX,(2026 XX),2026-12-03,25.88,,smaller than 140 m,false,Apollo
 2026 XX1,(2026 XX1),2026-12-03,23.24,,smaller than 140 m,false,Apollo
@@ -43307,17 +43310,17 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 XK1,(2026 XK1),2026-12-04,22.79,,smaller than 140 m,false,Apollo
 2026 XN1,(2026 XN1),2026-12-04,26.65,,smaller than 140 m,false,Apollo
 2026 XQ1,(2026 XQ1),2026-12-04,26.40,,smaller than 140 m,false,Apollo
-2026 XB2,(2026 XB2),2026-12-05,22.43,,smaller than 140 m,false,Amor
+2026 XB2,(2026 XB2),2026-12-05,22.44,,smaller than 140 m,false,Amor
 2026 XH3,(2026 XH3),2026-12-05,22.21,,smaller than 140 m,false,Amor
 2026 XL1,(2026 XL1),2026-12-05,27.37,,smaller than 140 m,false,Apollo
 2026 XO1,(2026 XO1),2026-12-05,26.68,,smaller than 140 m,false,Apollo
 2026 XS1,(2026 XS1),2026-12-05,26.60,,smaller than 140 m,false,Apollo
-2026 XT9,(2026 XT9),2026-12-05,22.32,,smaller than 140 m,false,Amor
+2026 XT9,(2026 XT9),2026-12-05,22.31,,smaller than 140 m,false,Amor
 2026 XV1,(2026 XV1),2026-12-05,29.46,,smaller than 140 m,false,Apollo
-2026 XV2,(2026 XV2),2026-12-05,24.11,,smaller than 140 m,false,Apollo
+2026 XV2,(2026 XV2),2026-12-05,24.27,,smaller than 140 m,false,Apollo
 2026 XA2,(2026 XA2),2026-12-06,25.71,,smaller than 140 m,false,Aten
 2026 XF2,(2026 XF2),2026-12-06,27.38,,smaller than 140 m,false,Apollo
-2026 XG9,(2026 XG9),2026-12-06,20.19,,140 m to 1 km,false,Apollo
+2026 XG9,(2026 XG9),2026-12-06,20.20,,140 m to 1 km,false,Apollo
 2026 XM3,(2026 XM3),2026-12-06,27.07,,smaller than 140 m,false,Apollo
 2026 XN5,(2026 XN5),2026-12-06,29.82,,smaller than 140 m,false,Apollo
 2026 XP3,(2026 XP3),2026-12-06,24.17,,smaller than 140 m,false,Amor
@@ -43329,13 +43332,13 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 XY2,(2026 XY2),2026-12-06,26.16,,smaller than 140 m,false,Aten
 2026 XA3,(2026 XA3),2026-12-07,25.11,,smaller than 140 m,false,Apollo
 2026 XA5,(2026 XA5),2026-12-07,25.84,,smaller than 140 m,false,Apollo
-2026 XB3,(2026 XB3),2026-12-07,25.33,,smaller than 140 m,false,Apollo
+2026 XB3,(2026 XB3),2026-12-07,25.39,,smaller than 140 m,false,Apollo
 2026 XB4,(2026 XB4),2026-12-07,24.92,,smaller than 140 m,false,Apollo
-2026 XC7,(2026 XC7),2026-12-07,23.93,,smaller than 140 m,false,Apollo
-2026 XF3,(2026 XF3),2026-12-07,26.05,,smaller than 140 m,false,Apollo
-2026 XG2,(2026 XG2),2026-12-07,26.02,,smaller than 140 m,false,Apollo
+2026 XC7,(2026 XC7),2026-12-07,24.01,,smaller than 140 m,false,Apollo
+2026 XF3,(2026 XF3),2026-12-07,26.11,,smaller than 140 m,false,Apollo
+2026 XG2,(2026 XG2),2026-12-07,26.06,,smaller than 140 m,false,Apollo
 2026 XG3,(2026 XG3),2026-12-07,25.70,,smaller than 140 m,false,Apollo
-2026 XH2,(2026 XH2),2026-12-07,26.39,,smaller than 140 m,false,Apollo
+2026 XH2,(2026 XH2),2026-12-07,26.41,,smaller than 140 m,false,Apollo
 2026 XH4,(2026 XH4),2026-12-07,25.04,,smaller than 140 m,false,Apollo
 2026 XJ2,(2026 XJ2),2026-12-07,25.37,,smaller than 140 m,false,Apollo
 2026 XJ3,(2026 XJ3),2026-12-07,25.24,,smaller than 140 m,false,Amor
@@ -43347,11 +43350,11 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 XQ2,(2026 XQ2),2026-12-07,27.55,,smaller than 140 m,false,Apollo
 2026 XQ3,(2026 XQ3),2026-12-07,26.07,,smaller than 140 m,false,Apollo
 2026 XQ9,(2026 XQ9),2026-12-07,23.47,,smaller than 140 m,false,Aten
-2026 XR2,(2026 XR2),2026-12-07,24.42,,smaller than 140 m,false,Amor
+2026 XR2,(2026 XR2),2026-12-07,24.45,,smaller than 140 m,false,Amor
 2026 XR3,(2026 XR3),2026-12-07,25.91,,smaller than 140 m,false,Amor
 2026 XS3,(2026 XS3),2026-12-07,24.24,,smaller than 140 m,false,Amor
-2026 XT2,(2026 XT2),2026-12-07,25.71,,smaller than 140 m,false,Amor
-2026 XT3,(2026 XT3),2026-12-07,22.38,,smaller than 140 m,false,Apollo
+2026 XT2,(2026 XT2),2026-12-07,25.70,,smaller than 140 m,false,Amor
+2026 XT3,(2026 XT3),2026-12-07,22.41,,smaller than 140 m,false,Apollo
 2026 XU3,(2026 XU3),2026-12-07,28.18,,smaller than 140 m,false,Apollo
 2026 XZ2,(2026 XZ2),2026-12-07,29.59,,smaller than 140 m,false,Apollo
 2026 XU9,(2026 XU9),2026-12-08,29.38,,smaller than 140 m,false,Apollo
@@ -43360,10 +43363,10 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 XD4,(2026 XD4),2026-12-09,27.70,,smaller than 140 m,false,Apollo
 2026 XD9,(2026 XD9),2026-12-09,24.15,,smaller than 140 m,false,Amor
 2026 XE4,(2026 XE4),2026-12-09,28.43,,smaller than 140 m,false,Apollo
-2026 XE9,(2026 XE9),2026-12-09,20.77,,140 m to 1 km,false,Amor
+2026 XE9,(2026 XE9),2026-12-09,20.82,,140 m to 1 km,false,Amor
 2026 XF4,(2026 XF4),2026-12-09,25.97,,smaller than 140 m,false,Apollo
 2026 XG4,(2026 XG4),2026-12-09,28.99,,smaller than 140 m,false,Apollo
-2026 XG5,(2026 XG5),2026-12-09,27.79,,smaller than 140 m,false,Apollo
+2026 XG5,(2026 XG5),2026-12-09,27.80,,smaller than 140 m,false,Apollo
 2026 XJ6,(2026 XJ6),2026-12-09,24.94,,smaller than 140 m,false,Apollo
 2026 XP5,(2026 XP5),2026-12-09,25.52,,smaller than 140 m,false,Apollo
 2026 XP9,(2026 XP9),2026-12-09,22.31,,smaller than 140 m,false,Amor
@@ -43377,79 +43380,111 @@ designation,name,first_observed,absolute_magnitude,diameter_km,size_band,potenti
 2026 XZ4,(2026 XZ4),2026-12-09,24.28,,smaller than 140 m,false,Amor
 2026 XB5,(2026 XB5),2026-12-10,29.30,,smaller than 140 m,false,Apollo
 2026 XB6,(2026 XB6),2026-12-10,24.77,,smaller than 140 m,false,Amor
-2026 XC6,(2026 XC6),2026-12-10,24.30,,smaller than 140 m,false,Amor
-2026 XD5,(2026 XD5),2026-12-10,25.88,,smaller than 140 m,false,Apollo
-2026 XE5,(2026 XE5),2026-12-10,26.20,,smaller than 140 m,false,Aten
+2026 XC6,(2026 XC6),2026-12-10,24.43,,smaller than 140 m,false,Amor
+2026 XD5,(2026 XD5),2026-12-10,25.93,,smaller than 140 m,false,Apollo
+2026 XE5,(2026 XE5),2026-12-10,26.22,,smaller than 140 m,false,Aten
 2026 XF5,(2026 XF5),2026-12-10,27.84,,smaller than 140 m,false,Apollo
 2026 XF6,(2026 XF6),2026-12-10,24.63,,smaller than 140 m,false,Amor
-2026 XK6,(2026 XK6),2026-12-10,24.46,,smaller than 140 m,false,Apollo
+2026 XK6,(2026 XK6),2026-12-10,24.44,,smaller than 140 m,false,Apollo
 2026 XM6,(2026 XM6),2026-12-10,24.05,,smaller than 140 m,false,Apollo
 2026 XR4,(2026 XR4),2026-12-10,26.32,,smaller than 140 m,false,Aten
 2026 XU6,(2026 XU6),2026-12-10,24.39,,smaller than 140 m,false,Apollo
-2026 XW4,(2026 XW4),2026-12-10,25.63,,smaller than 140 m,false,Apollo
+2026 XW4,(2026 XW4),2026-12-10,25.53,,smaller than 140 m,false,Apollo
 2026 XX4,(2026 XX4),2026-12-10,26.83,,smaller than 140 m,false,Aten
 2026 XX9,(2026 XX9),2026-12-10,27.27,,smaller than 140 m,false,Apollo
 2026 XY4,(2026 XY4),2026-12-10,27.66,,smaller than 140 m,false,Apollo
 2026 XY5,(2026 XY5),2026-12-10,25.47,,smaller than 140 m,false,Apollo
 2026 XA7,(2026 XA7),2026-12-11,22.70,,smaller than 140 m,false,Apollo
 2026 XE6,(2026 XE6),2026-12-11,29.29,,smaller than 140 m,false,Apollo
-2026 XK5,(2026 XK5),2026-12-11,27.41,,smaller than 140 m,false,Aten
-2026 XK7,(2026 XK7),2026-12-11,22.99,,smaller than 140 m,false,Amor
-2026 XM9,(2026 XM9),2026-12-11,22.37,,smaller than 140 m,false,Apollo
-2026 XS5,(2026 XS5),2026-12-11,27.14,,smaller than 140 m,false,Amor
-2026 XU5,(2026 XU5),2026-12-11,23.26,,smaller than 140 m,false,Apollo
+2026 XK5,(2026 XK5),2026-12-11,27.40,,smaller than 140 m,false,Aten
+2026 XK7,(2026 XK7),2026-12-11,23.06,,smaller than 140 m,false,Amor
+2026 XM9,(2026 XM9),2026-12-11,22.44,,smaller than 140 m,false,Apollo
+2026 XS5,(2026 XS5),2026-12-11,27.13,,smaller than 140 m,false,Amor
+2026 XU5,(2026 XU5),2026-12-11,23.25,,smaller than 140 m,false,Apollo
 2026 XW5,(2026 XW5),2026-12-11,28.79,,smaller than 140 m,false,Aten
 2026 XZ6,(2026 XZ6),2026-12-11,22.78,,smaller than 140 m,false,Apollo
-2026 XD10,(2026 XD10),2026-12-12,21.21,,140 m to 1 km,false,Amor
+2026 XD10,(2026 XD10),2026-12-12,21.16,,140 m to 1 km,false,Amor
 2026 XD6,(2026 XD6),2026-12-12,23.19,,smaller than 140 m,false,Apollo
+2026 XG10,(2026 XG10),2026-12-12,19.90,,140 m to 1 km,false,Amor
 2026 XG6,(2026 XG6),2026-12-12,24.48,,smaller than 140 m,false,Amor
 2026 XG7,(2026 XG7),2026-12-12,26.19,,smaller than 140 m,false,Apollo
 2026 XH7,(2026 XH7),2026-12-12,28.80,,smaller than 140 m,false,Apollo
-2026 XK9,(2026 XK9),2026-12-12,26.83,,smaller than 140 m,false,Apollo
-2026 XL6,(2026 XL6),2026-12-12,23.93,,smaller than 140 m,false,Apollo
+2026 XK9,(2026 XK9),2026-12-12,26.96,,smaller than 140 m,false,Apollo
+2026 XL6,(2026 XL6),2026-12-12,23.96,,smaller than 140 m,false,Apollo
 2026 XL7,(2026 XL7),2026-12-12,23.66,,smaller than 140 m,false,Apollo
-2026 XS9,(2026 XS9),2026-12-12,24.04,,smaller than 140 m,false,Apollo
+2026 XS9,(2026 XS9),2026-12-12,23.99,,smaller than 140 m,false,Apollo
 2026 XV5,(2026 XV5),2026-12-12,25.72,,smaller than 140 m,false,Apollo
-2026 XV6,(2026 XV6),2026-12-12,25.70,,smaller than 140 m,false,Apollo
+2026 XV6,(2026 XV6),2026-12-12,25.68,,smaller than 140 m,false,Apollo
+2026 XH10,(2026 XH10),2026-12-13,26.02,,smaller than 140 m,false,Amor
 2026 XJ7,(2026 XJ7),2026-12-13,23.88,,smaller than 140 m,false,Aten
 2026 XO5,(2026 XO5),2026-12-13,24.55,,smaller than 140 m,false,Aten
 2026 XW6,(2026 XW6),2026-12-13,26.25,,smaller than 140 m,false,Apollo
-2026 XA6,(2026 XA6),2026-12-14,23.37,,smaller than 140 m,false,Apollo
+2026 XA6,(2026 XA6),2026-12-14,23.35,,smaller than 140 m,false,Apollo
 2026 XB7,(2026 XB7),2026-12-14,25.54,,smaller than 140 m,false,Apollo
 2026 XD7,(2026 XD7),2026-12-14,25.43,,smaller than 140 m,false,Apollo
-2026 XF7,(2026 XF7),2026-12-14,26.45,,smaller than 140 m,false,Apollo
+2026 XF7,(2026 XF7),2026-12-14,26.56,,smaller than 140 m,false,Apollo
 2026 XH6,(2026 XH6),2026-12-14,25.03,,smaller than 140 m,false,Apollo
 2026 XH9,(2026 XH9),2026-12-14,23.76,,smaller than 140 m,false,Amor
-2026 XM7,(2026 XM7),2026-12-14,27.22,,smaller than 140 m,false,Apollo
+2026 XM7,(2026 XM7),2026-12-14,27.23,,smaller than 140 m,false,Apollo
 2026 XN6,(2026 XN6),2026-12-14,24.61,,smaller than 140 m,false,Apollo
 2026 XN7,(2026 XN7),2026-12-14,28.38,,smaller than 140 m,false,Apollo
-2026 XO9,(2026 XO9),2026-12-14,24.59,,smaller than 140 m,false,Apollo
+2026 XO9,(2026 XO9),2026-12-14,24.64,,smaller than 140 m,false,Apollo
 2026 XA9,(2026 XA9),2026-12-15,26.35,,smaller than 140 m,false,Aten
-2026 XB10,(2026 XB10),2026-12-15,24.24,,smaller than 140 m,false,Apollo
-2026 XB9,(2026 XB9),2026-12-15,27.45,,smaller than 140 m,false,Apollo
+2026 XB10,(2026 XB10),2026-12-15,24.31,,smaller than 140 m,false,Apollo
+2026 XB9,(2026 XB9),2026-12-15,27.43,,smaller than 140 m,false,Apollo
 2026 XC9,(2026 XC9),2026-12-15,27.02,,smaller than 140 m,false,Apollo
-2026 XF9,(2026 XF9),2026-12-15,25.41,,smaller than 140 m,false,Apollo
-2026 XJ9,(2026 XJ9),2026-12-15,25.47,,smaller than 140 m,false,Apollo
+2026 XF9,(2026 XF9),2026-12-15,25.39,,smaller than 140 m,false,Apollo
+2026 XJ9,(2026 XJ9),2026-12-15,25.43,,smaller than 140 m,false,Apollo
 2026 XL9,(2026 XL9),2026-12-15,25.45,,smaller than 140 m,false,Apollo
 2026 XO7,(2026 XO7),2026-12-15,28.39,,smaller than 140 m,false,Apollo
-2026 XZ8,(2026 XZ8),2026-12-15,25.92,,smaller than 140 m,false,Apollo
+2026 XV10,(2026 XV10),2026-12-15,20.51,,140 m to 1 km,false,Amor
+2026 XW10,(2026 XW10),2026-12-15,22.40,,smaller than 140 m,false,Apollo
+2026 XZ8,(2026 XZ8),2026-12-15,25.93,,smaller than 140 m,false,Apollo
 2026 XZ9,(2026 XZ9),2026-12-15,22.66,,smaller than 140 m,false,Apollo
-2026 YA,(2026 YA),2026-12-16,25.50,,smaller than 140 m,false,Apollo
+2026 YG1,(2026 YG1),2026-12-15,23.61,,smaller than 140 m,false,Amor
+2026 YQ1,(2026 YQ1),2026-12-15,25.71,,smaller than 140 m,false,Apollo
+2026 YA,(2026 YA),2026-12-16,25.43,,smaller than 140 m,false,Apollo
 2026 YB,(2026 YB),2026-12-16,24.32,,smaller than 140 m,false,Apollo
 2026 YC,(2026 YC),2026-12-16,26.35,,smaller than 140 m,false,Aten
 2026 YD,(2026 YD),2026-12-16,25.64,,smaller than 140 m,false,Apollo
 2026 YE,(2026 YE),2026-12-16,28.41,,smaller than 140 m,false,Apollo
-2026 YF,(2026 YF),2026-12-16,27.62,,smaller than 140 m,false,Apollo
-2026 YG,(2026 YG),2026-12-16,27.05,,smaller than 140 m,false,Apollo
-2026 YH,(2026 YH),2026-12-16,26.68,,smaller than 140 m,false,Apollo
-2026 YJ,(2026 YJ),2026-12-16,24.46,,smaller than 140 m,false,Apollo
+2026 YF,(2026 YF),2026-12-16,27.44,,smaller than 140 m,false,Apollo
+2026 YG,(2026 YG),2026-12-16,27.12,,smaller than 140 m,false,Apollo
+2026 YH,(2026 YH),2026-12-16,26.62,,smaller than 140 m,false,Apollo
+2026 YJ,(2026 YJ),2026-12-16,24.36,,smaller than 140 m,false,Apollo
 2026 YK,(2026 YK),2026-12-16,26.84,,smaller than 140 m,false,Apollo
 2026 YL,(2026 YL),2026-12-16,27.62,,smaller than 140 m,false,Apollo
 2026 YM,(2026 YM),2026-12-16,25.48,,smaller than 140 m,false,Apollo
-2026 YU,(2026 YU),2026-12-16,25.48,,smaller than 140 m,false,Apollo
-2026 YN,(2026 YN),2026-12-17,29.04,,smaller than 140 m,false,Aten
-2026 YO,(2026 YO),2026-12-17,22.13,,smaller than 140 m,false,Apollo
-2026 YP,(2026 YP),2026-12-17,29.29,,smaller than 140 m,false,Apollo
+2026 YT1,(2026 YT1),2026-12-16,24.58,,smaller than 140 m,false,Amor
+2026 YU,(2026 YU),2026-12-16,25.53,,smaller than 140 m,false,Apollo
+2026 YA1,(2026 YA1),2026-12-17,27.84,,smaller than 140 m,false,Apollo
+2026 YA2,(2026 YA2),2026-12-17,26.64,,smaller than 140 m,false,Amor
+2026 YN,(2026 YN),2026-12-17,29.00,,smaller than 140 m,false,Aten
+2026 YO,(2026 YO),2026-12-17,22.02,,smaller than 140 m,false,Apollo
+2026 YP,(2026 YP),2026-12-17,29.40,,smaller than 140 m,false,Apollo
 2026 YQ,(2026 YQ),2026-12-17,25.88,,smaller than 140 m,false,Apollo
 2026 YS,(2026 YS),2026-12-17,23.26,,smaller than 140 m,false,Amor
-2026 YT,(2026 YT),2026-12-17,25.85,,smaller than 140 m,false,Apollo
+2026 YT,(2026 YT),2026-12-17,25.74,,smaller than 140 m,false,Apollo
+2026 YW,(2026 YW),2026-12-17,22.90,,smaller than 140 m,false,Amor
+2026 YY,(2026 YY),2026-12-17,23.14,,smaller than 140 m,false,Apollo
+2026 YC1,(2026 YC1),2026-12-18,23.20,,smaller than 140 m,false,Aten
+2026 YD2,(2026 YD2),2026-12-18,23.44,,smaller than 140 m,false,Amor
+2026 YE1,(2026 YE1),2026-12-18,25.56,,smaller than 140 m,false,Amor
+2026 YF1,(2026 YF1),2026-12-18,27.22,,smaller than 140 m,false,Apollo
+2026 YH1,(2026 YH1),2026-12-18,23.54,,smaller than 140 m,false,Apollo
+2026 YJ1,(2026 YJ1),2026-12-18,29.61,,smaller than 140 m,false,Apollo
+2026 YU1,(2026 YU1),2026-12-18,23.34,,smaller than 140 m,false,Apollo
+2026 YV,(2026 YV),2026-12-18,23.93,,smaller than 140 m,false,Apollo
+2026 YV1,(2026 YV1),2026-12-18,23.50,,smaller than 140 m,false,Amor
+2026 YW1,(2026 YW1),2026-12-18,23.18,,smaller than 140 m,false,Apollo
+2026 YX,(2026 YX),2026-12-18,24.89,,smaller than 140 m,false,Apollo
+2026 YZ,(2026 YZ),2026-12-18,23.10,,smaller than 140 m,false,Apollo
+2026 YB2,(2026 YB2),2026-12-19,25.30,,smaller than 140 m,false,Amor
+2026 YL1,(2026 YL1),2026-12-19,27.36,,smaller than 140 m,false,Apollo
+2026 YM1,(2026 YM1),2026-12-19,25.23,,smaller than 140 m,false,Apollo
+2026 YN1,(2026 YN1),2026-12-19,23.99,,smaller than 140 m,false,Amor
+2026 YO1,(2026 YO1),2026-12-19,28.17,,smaller than 140 m,false,Apollo
+2026 YR1,(2026 YR1),2026-12-19,24.29,,smaller than 140 m,false,Amor
+2026 YS1,(2026 YS1),2026-12-19,25.36,,smaller than 140 m,false,Apollo
+2026 YZ1,(2026 YZ1),2026-12-19,24.14,,smaller than 140 m,false,Apollo
+2026 YE2,(2026 YE2),2026-12-21,26.50,,smaller than 140 m,false,Apollo
