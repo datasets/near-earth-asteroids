@@ -29,7 +29,7 @@ Sizes are estimated from brightness, as NASA's Center for Near Earth Object Stud
 
 Source: NASA/JPL Solar System Dynamics, Small-Body Database Query API (https://ssd-api.jpl.nasa.gov/doc/sbdb_query.html), near-Earth object group, retrieved 21 December 2026. `archive/sources.json` records the request URL, size and sha256; the 3.4 MB response itself is not stored here.
 
-Licence: public domain. The data come from NASA's Jet Propulsion Laboratory (operated by Caltech for NASA) and are released without restriction as US government data. Please credit: NASA/JPL Solar System Dynamics, data retrieved on 19 December 2026.
+Licence: public domain. The data come from NASA's Jet Propulsion Laboratory (operated by Caltech for NASA) and are released without restriction as US government data. Please credit: NASA/JPL Solar System Dynamics, data retrieved on 21 December 2026.
 
 ## Upkeep
 
