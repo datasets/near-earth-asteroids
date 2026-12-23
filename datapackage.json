@@ -1,7 +1,7 @@
 {
   "name": "near-earth-asteroids",
   "title": "Near-Earth asteroids",
-  "description": "Astronomers now find about 3,000 near-Earth asteroids a year, up from 38 in 1990, and almost all are smaller than 140 m. Every known near-Earth asteroid, about 43,000, with when it was first seen, its size and whether it is potentially hazardous.",
+  "description": "Astronomers now find about 3,000 near-Earth asteroids a year, up from a few dozen in 1990, and almost all are smaller than 140 m. Every known near-Earth asteroid, about 43,000, with when it was first seen, its size and whether it is potentially hazardous.",
   "keywords": [
     "near-earth asteroids",
     "near-earth objects",
@@ -195,7 +195,7 @@
     {
       "name": "found-per-year",
       "title": "Astronomers now find about 3,000 near-Earth asteroids a year, almost all smaller than 140 m",
-      "description": "Near-Earth asteroids by year of first observation and size, 1980-2026 (2026 to mid-December). In 2025, 3,152 were found: 2,862 smaller than 140 m, 288 between 140 m and 1 km, and 2 of 1 km or more. (9 asteroids of unknown size are not shown.)",
+      "description": "Near-Earth asteroids by year of first observation and size, 1980-2026 (2026 so far). In 2025, 3,151 were found: 2,862 smaller than 140 m, 287 between 140 m and 1 km, and 2 of 1 km or more. (9 asteroids of unknown size are not shown.)",
       "resources": [
         "neas-found-per-year"
       ],

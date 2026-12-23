@@ -1,5 +1,7 @@
 # Fact sheet (for the fact check; excluded from DataHub sync)
 
+This check was made on 19 December 2026 data. README.md has since been updated to newer data; see its text for the current release.
+
 ```sh
 python3 - <<'PY'
 import csv
